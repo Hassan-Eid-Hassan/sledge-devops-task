@@ -44,7 +44,7 @@ jobs:
       - name: Secret scan (trufflehog)
         uses: trufflesecurity/trufflehog@v3.101.0
         with:
-          extra_args: --only-results --fail
+          extra_args: --fail
 
   deploy:
     name: Deploy
