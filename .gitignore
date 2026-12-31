@@ -1,0 +1,21 @@
+# Node
+app/node_modules/
+app/package-lock.json
+
+# Terraform
+infrastructure/.terraform/
+infrastructure/terraform.tfstate
+infrastructure/terraform.tfstate.backup
+infrastructure/*.auto.tfvars
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Env files (never commit real secrets)
+app/.env
+infrastructure/terraform.tfvars

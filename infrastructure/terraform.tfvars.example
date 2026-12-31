@@ -1,0 +1,20 @@
+# terraform.tfvars.example
+# Copy to terraform.tfvars and fill in real values
+
+environment         = "dev"
+skip_creds          = false
+instance_type       = "t3.micro"
+app_name            = "sledge-nodeApp"
+secret_prefix       = "sledge-nodeApp/"
+aws_account_id      = "CHANGE_ME_account_id"
+ami_id              = "ami-0c55b159cbfafe1f0"
+vpc_cidr            = "10.0.0.0/16"
+availability_zones  = ["us-east-1a", "us-east-1b"]
+alarm_threshold     = 5
+alarm_period        = 300
+
+# Secret 1: config
+config_secret_value = "{\"APP_NAME\":\"sledge-nodeApp\",\"PORT\":\"3000\"}"
+
+# Secret 2: credentials
+creds_secret_value  = "{\"JWT_SECRET\":\"CHANGE_ME\",\"API_KEY\":\"CHANGE_ME\"}"
